@@ -1,0 +1,8 @@
+
+Ollama functions as a lightweight, user-friendly interface for executing various
+LLMs—including LLaMA, Mistral, Phi-4, and Google's Gemma—on personal hardware.
+It abstracts away the complexities of model deployment, allowing developers
+to focus on building applications without managing cloud infrastructure
+or incurring usage-based costs. Ollama supports both command-line interface (CLI)
+and application programming interface (API) interactions,
+making it versatile for different development environments

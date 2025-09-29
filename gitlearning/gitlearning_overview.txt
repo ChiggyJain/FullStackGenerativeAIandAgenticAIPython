@@ -1,0 +1,12 @@
+
+
+git init   # if not already initialized
+
+# Set your personal identity
+git config user.name "Chirag Jain"
+git config user.email "cjain9975@gmail.com"
+
+# Add GitHub remote (note the alias github.com-cjain)
+git remote add origin git@github.com-cjain:ChiggyJain/gitthree.git
+
+

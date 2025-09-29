@@ -1,0 +1,10 @@
+
+Speech to Speech =>
+a) Audio -> LLM -> Audio
+b) Here we can use any LLM model as per our requirement who takes input as voices and output to voices
+c) Limited steps involved and low latency
+d) Right now only OPENAI is supporting StoS
+Chained Architecture =>
+a) Audio -> Text -> LLM -> Text -> Audio
+b) Here we can use any LLM model as per our requirement who takes input as text and output to text
+c) More steps involved and high latency

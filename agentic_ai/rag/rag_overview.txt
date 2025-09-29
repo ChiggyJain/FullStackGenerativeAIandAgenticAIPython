@@ -1,0 +1,8 @@
+
+
+RAG: Have two phases
+1) Indexing Phase: User provide bulk data in the form of documents, pdf, text, db-data etc.
+Indexing-Phase >> Chunking-Data/Spilt-Data >> Generating-Vector-Embedding (by any Embedding Model) >> Store Generated-Vector-Embedding (in any vector DB)
+2) Retrieval Phase: User chatting with data [after indexing phase]
+Retrieval-Phase1.1 >> User Input Query >> Generating-Vector-Embedding (by any Embedding Model) >> Getting Similar Stored-Indexing-Phase Vector-Embedding Data (via User Query)
+Retrieval-Phase1.2 >> User Input Query + Getting Similar Stored-Indexing-Phase Vector-Embedding Data (via User Query) >> Any LLM Model >> Output Response

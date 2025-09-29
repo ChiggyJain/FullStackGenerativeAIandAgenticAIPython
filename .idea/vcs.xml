@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/gitlearning/gitone" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/gitlearning/gittest1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/gitlearning/gitthree" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/gitlearning/gittwo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/gitlearning/golang" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/gitlearning/open-source-11" vcs="Git" />
+  </component>
+</project>

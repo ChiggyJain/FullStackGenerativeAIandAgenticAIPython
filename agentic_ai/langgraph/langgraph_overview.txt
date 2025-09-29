@@ -1,0 +1,5 @@
+
+1) Each node is a function
+2) Edges is connection between nodes
+3) State is piece of data
+4) Each node can take input state-data, process, modify as per requirement and return updated state-data

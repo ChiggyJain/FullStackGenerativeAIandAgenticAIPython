@@ -1,0 +1,20 @@
+
+Portainer URL Local-Machine Installed Via Docker Image and Is a Hub of different types
+of container services like docker, kubernetes etc =>
+http://localhost:9000/#!/home
+
+HuggingFace Token =>
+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
+
+Gemini API Key =>
+AIzaSyBdKFI0aJCKsHy_7ufQ8rJEvqRI83_mkpo
+
+OpenAI API Key =>
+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
+
+
+
+
+/home/chirag/Downloads/docker_all_container_test_data
+
+

@@ -1,0 +1,15 @@
+
+services:
+  valkey:
+    image: valkey/valkey
+    ports:
+      - 6379:6379
+  rq-dashboard:
+    image: eoranged/rq-dashboard
+    ports:
+      - "9181:9181"
+    environment:
+      RQ_DASHBOARD_REDIS_URL: redis://valkey:6379/0
+    depends_on:
+      - valkey
+

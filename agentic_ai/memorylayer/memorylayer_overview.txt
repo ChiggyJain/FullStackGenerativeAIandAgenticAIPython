@@ -1,0 +1,19 @@
+
+Every LLM always have a limited context window data.
+Example: 1 millions token as input data
+
+Two Type of Memory Layer in any LLM =>
+1) Short Term Memory (STM) =>
+a) Active session history purpose only, Ongoing session conservation history only
+2) Long Term Memory (LTM) =>
+a) Stay forever, Stored into any DB level as persistent
+b)Here it is ongoing memory, and we need to decide
+what to extract data from long-term memory for input data to LLM model
+bcz every llm has limitation context window
+Factual Memory =>
+a) Facts about the user like name, age, location
+b) This is something always there in context window
+Episodic Memory =>
+Ondemand means fetching from DB
+Semantic Memory =>
+Abstract knowledge, Generalized

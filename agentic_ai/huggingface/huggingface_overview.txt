@@ -1,0 +1,11 @@
+
+Hugging Face is a company and open-source platform that specializes in
+Natural Language Processing (NLP) and machine learning models.
+It provides:
+Transformers library – pre-trained models for tasks like
+text generation, classification, translation, summarization, etc.
+Datasets library – ready-to-use datasets for ML training.
+Tokenizers library – tools to convert raw text into machine-readable input.
+Model Hub – a repository to share and use pre-trained models.
+Essentially, Hugging Face makes state-of-the-art AI models accessible
+and usable for developers, researchers, and businesses without building models from scratch.
